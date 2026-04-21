@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- <img src="images\1.jpg" alt="Raj Anand Profile Picture" class="profile-photo" style="display: block; border:1px solid #F00; visibility: visible;">     -->
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1 class="logo">hello</h1>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="theme-toggle">
+                    <button id="theme-toggle" class="toggle-btn">
+                        <span class="icon">🌙</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content"> 
+            <h1>Hello, I'm <span class="hero-name">Raj Anand</span></h1>
+            <p>Full-Stack Web Developer | UI/UX Designer | Creative Maker</p>
+            <div class="hero-buttons">
+                <a href="projects.html" class="btn primary">View My Work</a>
+                <a href="contact.html" class="btn secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="profile-photo-wrapper">
+                <img src="images/raj 3.jpeg" alt="Raj Anand Profile Picture" class="profile-photo" style="z-index:999">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a passionate full-stack developer with over 1 years of experience creating digital solutions that make a difference. I specialize in modern web technologies and love turning complex problems into simple, beautiful designs.</p>
+                    <p>I started my coding journey as a complete beginner, learning HTML and CSS from scratch. My first simple website was a basic page that taught me the fundamentals of web development. As a fresher web developer, I built upon these basics to create more complex projects.</p>
+                    <p>When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or enjoying outdoor adventures.</p>
+                </div>
+                <div class="skills">
+                    <h3>Skills</h3>
+                    <div class="skill-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>Python</span>
+                        <span>UI/UX Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="stats">
+        <div class="container">
+            <h2>My Achievements</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="50">0</div>
+                    <h3>Projects Completed</h3>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="5">0</div>
+                    <h3>Years Experience</h3>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="100">0</div>
+                    <h3>Happy Clients</h3>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="10">0</div>
+                    <h3>Awards Won</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2>My Services</h2>
+            <p class="services-intro">I offer a range of web development services to help bring your ideas to life. From concept to deployment, I'm here to create exceptional digital experiences.</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Web Development</h3>
+                    <p>Custom websites and web applications built with modern technologies. I create responsive, fast, and user-friendly solutions tailored to your needs.</p>
+                    <ul>
+                        <li>Front-end Development (React, Vue, HTML/CSS)</li>
+                        <li>Full-stack Applications</li>
+                        <li>E-commerce Solutions</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>UI/UX Design</h3>
+                    <p>User-centered design that focuses on creating intuitive and engaging interfaces. I combine aesthetics with functionality to deliver exceptional user experiences.</p>
+                    <ul>
+                        <li>User Research & Analysis</li>
+                        <li>Wireframing & Prototyping</li>
+                        <li>Visual Design</li>
+                        <li>Usability Testing</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🚀</div>
+                    <h3>Performance Optimization</h3>
+                    <p>Improve your website's speed, SEO, and overall performance. I analyze and optimize every aspect to ensure your site runs smoothly and ranks well.</p>
+                    <ul>
+                        <li>Speed Optimization</li>
+                        <li>SEO Enhancement</li>
+                        <li>Code Refactoring</li>
+                        <li>Database Optimization</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>Mobile Development</h3>
+                    <p>Responsive design and mobile-first development to ensure your website looks and works great on all devices.</p>
+                    <ul>
+                        <li>Responsive Web Design</li>
+                        <li>Mobile App Development</li>
+                        <li>Progressive Web Apps</li>
+                        <li>Cross-platform Solutions</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>Maintenance & Support</h3>
+                    <p>Ongoing support and maintenance to keep your website up-to-date, secure, and performing at its best.</p>
+                    <ul>
+                        <li>Regular Updates</li>
+                        <li>Security Monitoring</li>
+                        <li>Bug Fixes</li>
+                        <li>Content Management</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Consulting</h3>
+                    <p>Technical consulting to help you make informed decisions about your web projects and technology stack.</p>
+                    <ul>
+                        <li>Technology Assessment</li>
+                        <li>Architecture Planning</li>
+                        <li>Code Reviews</li>
+                        <li>Best Practices Guidance</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <img src="https://picsum.photos/400/250?random=2" alt="Project 1">
+                    <div class="project-info">
+                        <h3>E-Commerce Pvvvsslatform</h3>
+                        <p>A full-stack e-commerce solution built with React and Node.js, featuring payment integration and admin dashboard.</p>
+                        <a href="#" class="btn small">View Details</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://picsum.photos/400/250?random=3" alt="Project 2">
+                    <div class="project-info">
+                        <h3>Task Management App</h3>
+                        <p>A collaborative task management tool with real-time updates, built using modern web technologies.</p>
+                        <a href="#" class="btn small">View Details</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://picsum.photos/400/250?random=4" alt="Project 3">
+                    <div class="project-info">
+                        <h3>Portfolio Website</h3>
+                        <p>A responsive portfolio website showcasing my work, built with HTML, CSS, and JavaScript.</p>
+                        <a href="#" class="btn small">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2>What Clients Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"Raj delivered exceptional work on our e-commerce platform. His attention to detail and technical expertise exceeded our expectations."</p>
+                    <div class="client-info">
+                        <img src="https://picsum.photos/50/50?random=6" alt="Client 1">
+                        <div>
+                            <h4>John Smith</h4>
+                            <span>CEO, TechCorp</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Working with Raj was a pleasure. He transformed our vision into a beautiful, functional website that our users love."</p>
+                    <div class="client-info">
+                        <img src="https://picsum.photos/50/50?random=7" alt="Client 2">
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <span>Founder, StartupXYZ</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Raj's UI/UX design skills are top-notch. He created an intuitive interface that significantly improved our user engagement."</p>
+                    <div class="client-info">
+                        <img src="https://picsum.photos/50/50?random=8" alt="Client 3">
+                        <div>
+                            <h4>Mike Davis</h4>
+                            <span>Product Manager, InnovateCo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="blog">
+        <div class="container">
+            <h2>Latest Blog Posts</h2>
+            <p class="blog-intro">Sharing insights, tutorials, and thoughts on web development, design, and technology.</p>
+            
+            <div class="blog-grid">
+                <article class="blog-post">
+                    <div class="blog-image">
+                        <img src="https://picsum.photos/400/250?random=5" alt="Blog Post 1">
+                    </div>
+                    <div class="blog-content">
+                        <h3>The Future of Web Development: Trends to Watch in 2026</h3>
+                        <p class="blog-meta">March 15, 2026 • 5 min read</p>
+                        <p>As we move further into 2026, the web development landscape continues to evolve rapidly. From AI-powered development tools to advanced web APIs, here's what you need to know about the upcoming trends...</p>
+                        <a href="blog.html#post1" class="btn small">Read More</a>
+                    </div>
+                </article>
+                
+                <article class="blog-post">
+                    <div class="blog-image">
+                        <img src="https://picsum.photos/400/250?random=6" alt="Blog Post 2">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Building Accessible Web Applications: A Developer's Guide</h3>
+                        <p class="blog-meta">March 10, 2026 • 8 min read</p>
+                        <p>Web accessibility is not just a nice-to-have feature—it's essential for creating inclusive digital experiences. Learn how to implement accessibility best practices in your next project...</p>
+                        <a href="blog.html#post2" class="btn small">Read More</a>
+                    </div>
+                </article>
+                
+                <article class="blog-post">
+                    <div class="blog-image">
+                        <img src="https://picsum.photos/400/250?random=7" alt="Blog Post 3">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Optimizing React Performance: Tips and Techniques</h3>
+                        <p class="blog-meta">March 5, 2026 • 6 min read</p>
+                        <p>React applications can sometimes suffer from performance issues as they grow. Discover practical techniques to optimize your React apps for better user experience and faster load times...</p>
+                        <a href="blog.html#post3" class="btn small">Read More</a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="blog-cta">
+                <a href="blog.html" class="btn primary">View All Posts</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+<div class="contact-content">
+
+                <div class="contact-info">
+                    <p>Let's work together! Feel free to reach out for collaborations or just to say hello.</p>
+                    <div class="contact-details">
+                        <p><strong>Email:</strong> raj.anand@example.com</p>
+                        <p><strong>Phone:</strong> (555) 123-4567</p>
+                        <p><strong>Location:</strong> San Francisco, CA</p>
+                    </div>
+                </div>
+                <form action="mailto:raj.anand@example.com" method="post" enctype="text/plain">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Raj Anand. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1 class="logo">Portfolio</h1>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="theme-toggle">
+                    <button id="theme-toggle" class="toggle-btn">
+                        <span class="icon">🌙</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="projects-page">
+        <div class="container">
+            <h2>My Projects</h2>
+            <p class="projects-intro">Here are some of the projects I've worked on. Each one represents a unique challenge and learning experience.</p>
+            
+            <div class="project-grid">
+                <div class="project-card detailed">
+                    <div class="project-image">
+                        <img src="https://picsum.photos/500/300?random=9" alt="E-Commerce Platform">
+                    </div>
+                    <div class="project-content">
+                        <h3>E-Commerce Platform</h3>
+                        <p class="project-description">A comprehensive e-commerce solution built with React for the front-end and Node.js for the back-end. Features include user authentication, product catalog, shopping cart, payment integration with Stripe, and an admin dashboard for inventory management.</p>
+                        <p class="project-details">This project involved creating a scalable e-commerce platform from scratch with microservices architecture for different aspects of the application, including user management, product inventory, order processing, and payment handling.</p>
+                        <p class="project-challenges">Implementing real-time inventory updates and using WebSockets and Redis for caching.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Stripe API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn small secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card detailed">
+                    <div class="project-image">
+                        <img src="https://picsum.photos/500/300?random=10" alt="Task Management App">
+                    </div>
+                    <div class="project-content">
+                        <h3>Task Management App</h3>
+                        <p class="project-description">A collaborative task management application with real-time updates using WebSockets. Users can create projects, assign tasks, set deadlines, and track progress.</p>
+                        <p class="project-details">Real-time collaboration platform where team members can see updates instantly. Features include task assignment, progress tracking, file attachments, and team chat integration.</p>
+                        <p class="project-challenges">Implementing real-time features with Socket.io and handling conflicts with optimistic updates.</p>
+                        <div class="project-tech">
+                            <span>Vue.js</span>
+                            <span>Express.js</span>
+                            <span>Socket.io</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn small secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card detailed">
+                    <div class="project-image">
+                        <img src="https://picsum.photos/500/300?random=11" alt="Weather Dashboard">
+                    </div>
+                    <div class="project-content">
+                        <h3>Weather Dashboard</h3>
+                        <p class="project-description">An interactive weather dashboard that displays current conditions and forecasts for multiple locations with location search and weather maps.</p>
+                        <p class="project-details">Comprehensive weather information in a clean, intuitive interface. Users can search worldwide, view detailed forecasts, and customize dashboard with favorite locations.</p>
+                        <p class="project-challenges">Working with external APIs with robust error handling and data caching strategies.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span>
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>OpenWeatherMap API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn small secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card detailed">
+                    <div class="project-image">
+                        <img src="https://picsum.photos/500/300?random=12" alt="Personal Finance Tracker">
+                    </div>
+                    <div class="project-content">
+                        <h3>Personal Finance Tracker</h3>
+                        <p class="project-description">A web application for tracking personal expenses and income with budget planning, expense categorization, and data visualization.</p>
+                        <p class="project-details">Tools for tracking expenses, setting budgets, and visualizing spending patterns. Includes automatic categorization and financial goal tracking.</p>
+                        <p class="project-challenges">Implementing strong security measures and data privacy protections for sensitive financial data.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Firebase</span>
+                            <span>Chart.js</span>
+                            <span>Material-UI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn small secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card detailed">
+                    <div class="project-image">
+                        <img src="https://picsum.photos/500/300?random=13" alt="Social Media Analytics Tool">
+                    </div>
+                    <div class="project-content">
+                        <h3>Social Media Analytics Tool</h3>
+                        <p class="project-description">A comprehensive analytics dashboard for social media managers tracking engagement metrics and audience growth across platforms.</p>
+                        <p class="project-details">Aggregates data from various social media platforms in an easy-to-understand dashboard. Includes automated reporting and competitor analysis.</p>
+                        <p class="project-challenges">Handling different authentication methods and rate limiting with robust data pipeline.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>D3.js</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn small secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card detailed">
+                    <div class="project-image">
+                        <img src="https://picsum.photos/500/300?random=14" alt="Learning Management System">
+                    </div>
+                    <div class="project-content">
+                        <h3>Learning Management System</h3>
+                        <p class="project-description">A comprehensive LMS for online education with course creation, student enrollment, progress tracking, interactive quizzes, and video streaming.</p>
+                        <p class="project-details">Platform for educators to create and deliver online courses effectively. Includes discussion forums, live chat, and learning progress tracking.</p>
+                        <p class="project-challenges">Building scalable video streaming with adaptive bitrate streaming.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>WebRTC</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn small secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Raj Anand. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
